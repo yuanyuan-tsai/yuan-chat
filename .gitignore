@@ -1,0 +1,50 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/*.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+
+# Lock files (optional - you may want to keep these)
+# package-lock.json
+# yarn.lock
+
+# Uploaded files
+static/avatar/*
+!static/avatar/.gitkeep
+!static/avatar/group_default.jpg
+!static/avatar/default.jpg
+static/file/*
+!static/file/.gitkeep
+
+# SSL certificates
+pkg/ssl/*.pem
+pkg/ssl/*.key
+pkg/ssl/*.crt

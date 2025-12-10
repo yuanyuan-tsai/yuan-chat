@@ -1,0 +1,47 @@
+[mainConfig]
+appName = "YuanChat"
+host = "0.0.0.0"
+port = 8000
+certFile = "./cert/server.crt"
+keyFile = "./cert/server.key"
+
+
+[mysqlConfig]
+host = "127.0.0.1"
+port = 3306
+user = "root"
+password = "password"
+databaseName = "yuanchat_db"
+
+[redisConfig]
+host = "127.0.0.1"
+port = 6379
+password = ""
+db = 0
+
+[googleOAuthConfig]
+clientID = "MY_CLIENT_ID"
+clientSecret = "MY_CLIENT_SECRET"
+redirectURL = "http://localhost:8000/auth/google/callback"
+
+[authCodeConfig]
+acessKeyID = ""
+acessKeySecret = ""
+signName = "阿里云短信测试"
+templateCode = "SMS_154950909"
+
+[logConfig]
+logPath = "./logs/yuanchat.log"
+
+[kafkaConfig]
+messageMode = "channel"  # 消息模式 channel 或 kafka
+hostPort = "kafka:9092"  # Kafka broker 地址 (docker service hostname)
+loginTopic = "login"
+logoutTopic = "logout"
+chatTopic = "chat_message"
+partitions = 0  #Kafka partition
+timeout = 1  # 秒
+
+[staticSrcConfig]
+staticAvatarPath = "./static/avatar/"
+staticFilePath = "./static/file/"
